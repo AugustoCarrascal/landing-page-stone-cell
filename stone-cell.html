@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stone Cell — Reparación de celulares y computadoras</title>
+<meta name="description" content="Stone Cell: reparación profesional de celulares Android/Apple y computadoras. Cambio de módulos, baterías, placas, formateos y más.">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/jpeg" href="images/Logo.jpeg">
+</head>
+<body>
+
+<div class="circuit-bg" aria-hidden="true"></div>
+<div class="trace-line" aria-hidden="true"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span class="dot"></span>STONE<span>_CELL</span></a>
+    <nav class="nav-links">
+      <a href="#servicios">Servicios</a>
+      <a href="#confianza">Por qué elegirnos</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary" id="wa-header" href="#" target="_blank" rel="noopener">Escribinos</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <a href="#servicios">Servicios</a>
+    <a href="#confianza">Por qué elegirnos</a>
+    <a href="#trabajos">Trabajos</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</header>
+
+<!-- ═══════════ HERO ═══════════ -->
+<div id="top"></div>
+<section class="hero" style="border-top:none;">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Servicio técnico Android · Apple · PC</span>
+      <h1>Reparamos lo que <em>otros no pueden</em>.</h1>
+      <p class="lead">Diagnóstico preciso, repuestos de calidad y trabajo prolijo en cada equipo que entra al taller. Módulos, baterías, placas y más — devolvemos tu celular o compu como si nada hubiera pasado.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" id="wa-hero" href="#" target="_blank" rel="noopener">
+          Consultar por WhatsApp
+        </a>
+        <a class="btn btn-ghost btn-lg" id="ig-hero" href="#" target="_blank" rel="noopener">
+          Ver trabajos en Instagram
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>100%</strong><span>DIAGNÓSTICO SIN CARGO</span></div>
+        <div><strong>GTIA</strong><span>POR ESCRITO</span></div>
+        <div><strong>iOS/AND</strong><span>Y COMPUTADORAS</span></div>
+      </div>
+    </div>
+
+    <div class="device-panel reveal">
+      <div class="device-svg-wrap">
+        <svg viewBox="0 0 260 340" width="100%" style="max-width:280px;display:block;margin:0 auto;">
+          <!-- phone body -->
+          <rect x="30" y="10" width="200" height="320" rx="26" fill="none" stroke="#2a3752" stroke-width="2"/>
+          <rect x="46" y="34" width="168" height="272" rx="6" fill="#0d1422" stroke="#212c40" stroke-width="1"/>
+          <!-- notch -->
+          <rect x="110" y="18" width="40" height="8" rx="4" fill="#212c40"/>
+          <!-- internal component outlines -->
+          <rect x="64" y="54" width="60" height="90" rx="4" fill="none" stroke="#2a3752" stroke-width="1.2"/>
+          <rect x="136" y="54" width="46" height="46" rx="4" fill="none" stroke="#2a3752" stroke-width="1.2"/>
+          <rect x="64" y="160" width="118" height="60" rx="4" fill="none" stroke="#2a3752" stroke-width="1.2"/>
+          <line x1="64" y1="238" x2="182" y2="238" stroke="#2a3752" stroke-width="1.2" stroke-dasharray="3 4"/>
+
+          <!-- labeled points -->
+          <circle class="pulse-dot" cx="94" cy="99" r="3.5" fill="#00e5c7"/>
+          <circle class="pulse-dot d2" cx="159" cy="77" r="3.5" fill="#3ea6ff"/>
+          <circle class="pulse-dot d3" cx="123" cy="190" r="3.5" fill="#3ea6ff"/>
+
+          <!-- scan line -->
+          <rect class="scan-line" x="46" y="34" width="168" height="2" fill="#00e5c7"/>
+
+          <!-- callouts -->
+          <text x="8" y="102" font-family="JetBrains Mono, monospace" font-size="8" fill="#8996ac">BAT</text>
+          <text x="188" y="72" font-family="JetBrains Mono, monospace" font-size="8" fill="#8996ac">CHIP</text>
+          <text x="8" y="193" font-family="JetBrains Mono, monospace" font-size="8" fill="#8996ac">FLEX</text>
+        </svg>
+      </div>
+      <div class="device-caption">
+        <span>DIAG_SCAN.exe</span>
+        <span class="live">● ANALIZANDO</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ SERVICIOS ═══════════ -->
+<section id="servicios">
+  <div class="trace-node"></div>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Lo que reparamos</span>
+      <h2>Un service completo, sin vueltas.</h2>
+      <p>Trabajamos sobre celulares Android, iPhone y computadoras. Estos son los servicios más pedidos en el taller.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="6" y="2" width="12" height="20" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Cambio de módulos</h3>
+        <p>Pantallas rotas, con líneas o que no responden al tacto. Módulos originales y alternativos de calidad.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="16" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="19" y="10" width="2.5" height="4" fill="currentColor"/></svg>
+        </div>
+        <h3>Cambio de baterías</h3>
+        <p>¿Se descarga rápido o se apaga solo? Reemplazo de batería con test de capacidad incluido.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="7" y="7" width="10" height="10" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Placas y flex de carga</h3>
+        <p>Reparación a nivel de componente: placas dañadas, pines de carga flojos o entrada que no conecta.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 20l4-4M8 16l9-9a2.1 2.1 0 013 3l-9 9-4 1z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Limpieza y mantenimiento</h3>
+        <p>Limpieza interna, cambio de pasta térmica y mantenimiento preventivo para que rinda más y dure más.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 0114-5.3M20 12a8 8 0 01-14 5.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M18 4v4h-4M6 20v-4h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Formateos y reseteos</h3>
+        <p>Formateo completo, restauración de fábrica y solución de errores de sistema en celulares y PC.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="5" y="10" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7a4 4 0 018 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Desbloqueos</h3>
+        <p>Desbloqueo de patrón, cuenta o equipo bloqueado, con los métodos correctos para cada modelo.</p>
+      </div>
+
+      <div class="service-card more reveal">
+        <span class="eyebrow" style="margin-bottom:10px;">+ más</span>
+        <h3 style="margin-bottom:6px;">¿Tenés otro problema?</h3>
+        <p style="color:var(--text-muted);font-size:.88rem;margin-bottom:16px;">Contanos qué le pasa a tu equipo y te decimos si tiene arreglo — sin compromiso.</p>
+        <a class="btn btn-ghost" id="wa-more" href="#" target="_blank" rel="noopener" style="font-size:.85rem;padding:9px 16px;">Preguntar por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CONFIANZA ═══════════ -->
+<section id="confianza">
+  <div class="trace-node"></div>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Por qué elegirnos</span>
+      <h2>Tu equipo, en buenas manos.</h2>
+      <p>Sabemos lo que significa depender del celular o la compu todos los días. Por eso trabajamos así:</p>
+    </div>
+
+    <div class="trust-grid reveal">
+      <div class="trust-item">
+        <span class="num">01 / DIAG</span>
+        <h3>Diagnóstico sin cargo</h3>
+        <p>Revisamos el equipo y te contamos qué tiene antes de cobrarte un peso.</p>
+      </div>
+      <div class="trust-item">
+        <span class="num">02 / GTIA</span>
+        <h3>Garantía por escrito</h3>
+        <p>Todo trabajo sale con garantía. Si algo falla por el arreglo, lo resolvemos.</p>
+      </div>
+      <div class="trust-item">
+        <span class="num">03 / PROC</span>
+        <h3>Repuestos de calidad</h3>
+        <p>Usamos módulos y componentes probados, no lo primero que aparece.</p>
+      </div>
+      <div class="trust-item">
+        <span class="num">04 / TIME</span>
+        <h3>Te avisamos todo</h3>
+        <p>Te mantenemos al tanto del estado de tu equipo por WhatsApp, paso a paso.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ GALERÍA / TRABAJOS ═══════════ -->
+<section id="trabajos">
+  <div class="trace-node"></div>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Trabajos realizados</span>
+      <h2>Algunos equipos que pasaron por el taller.</h2>
+      <p>Fotos reales de reparaciones hechas en el taller.</p>
+    </div>
+
+ <div class="gallery-grid reveal">
+      <figure data-slot="1">
+        <img src="images/trabajo1.jpg" alt="Trabajo realizado en el taller" loading="lazy">
+      </figure>
+      <figure data-slot="2">
+        <img src="images/trabajo2.jpg" alt="Trabajo realizado en el taller" loading="lazy">
+      </figure>
+      <figure data-slot="3">
+        <img src="images/trabajo3.jpg" alt="Trabajo realizado en el taller" loading="lazy">
+      </figure>
+      <figure data-slot="4">
+        <img src="images/trabajo4.jpg" alt="Trabajo realizado en el taller" loading="lazy">
+      </figure>
+      <figure data-slot="5">
+        <img src="images/trabajo5.jpg" alt="Trabajo realizado en el taller" loading="lazy">
+      </figure>
+      <figure data-slot="6">
+        <img src="images/trabajo6.jpg" alt="Trabajo realizado en el taller" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CONTACTO ═══════════ -->
+<section id="contacto">
+  <div class="trace-node"></div>
+  <div class="wrap">
+    <div class="contact-panel reveal">
+      <div>
+        <span class="eyebrow">Hablemos</span>
+        <h2>¿Le pasó algo a tu equipo?</h2>
+        <p>Contanos qué modelo tenés y qué le pasa. Te respondemos rápido y te decimos el diagnóstico sin compromiso.</p>
+      </div>
+      <div>
+        <div class="contact-actions">
+          <a class="btn btn-primary btn-lg" id="wa-contact" href="#" target="_blank" rel="noopener">
+            💬 Escribir por WhatsApp
+          </a>
+          <a class="btn btn-ghost btn-lg" id="ig-contact" href="#" target="_blank" rel="noopener">
+            📷 Ver Instagram
+          </a>
+        </div>
+        <div class="contact-info" style="margin-top:22px;">
+          <span><strong>WhatsApp:</strong> 11 5821-2724</span>
+          <span><strong>Instagram:</strong> @Stone_cell12</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+  <div class="wrap footer-row">
+    <a href="#top" class="logo"><span class="dot"></span>STONE<span style="color:var(--blue)">_CELL</span></a>
+    <span>Reparación de celulares y computadoras</span>
+    <span>© <span id="year"></span> Stone Cell — Todos los derechos reservados</span>
+  </div>
+</footer>
+
+<!-- ═══════════ WHATSAPP FLOTANTE ═══════════ -->
+<a class="float-wa" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M20.5 3.5A10.6 10.6 0 003 17.4L2 22l4.7-1a10.6 10.6 0 0013.8-17.5z" fill="#fff"/><path d="M8.4 7.6c.3-.6.5-.6.8-.6h.6c.2 0 .5 0 .7.5.3.6.9 2 1 2.1.1.2.1.4 0 .6-.1.2-.2.4-.4.6-.2.2-.4.4-.2.8.2.4 1 1.6 2.1 2.6 1.4 1.3 2.6 1.7 3 1.9.4.2.6.1.8-.1.2-.2.9-1 1.1-1.4.2-.3.5-.3.8-.2.3.1 2 1 2.4 1.1.4.2.6.3.7.4.1.2.1 1-.3 1.9-.4.9-2.1 1.8-2.9 1.8-.8 0-1.5.3-5-1.1-4.2-1.7-6.8-6-7-6.3-.2-.3-1.7-2.2-1.7-4.2 0-2 1-3 1.4-3.4z" fill="#25D366"/></svg>
+</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // ── DATOS DE CONTACTO ──────────────────────────────────
+  // Cambiá acá si el número o el usuario de instagram cambian.
+  const WHATSAPP_NUMBER = "5491158212724"; // 54 (arg) + 9 + 11 5821-2724
+  const WHATSAPP_MSG = encodeURIComponent("Hola! Vi tu página y quería consultarte por una reparación.");
+  const INSTAGRAM_USER = "Stone_cell12";
+
+  const waLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MSG}`;
+  const igLink = `https://instagram.com/${INSTAGRAM_USER}`;
+
+  ["wa-header","wa-hero","wa-more","wa-contact","wa-float"].forEach(id=>{
+    const el = document.getElementById(id);
+    if(el) el.href = waLink;
+  });
+  ["ig-hero","ig-contact"].forEach(id=>{
+    const el = document.getElementById(id);
+    if(el) el.href = igLink;
+  });
+
+  // ── menú mobile ──
+  const menuToggle = document.getElementById('menuToggle');
+  const mobilePanel = document.getElementById('mobilePanel');
+  menuToggle.addEventListener('click', ()=>{
+    const open = mobilePanel.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open);
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mobilePanel.querySelectorAll('a').forEach(a=>{
+    a.addEventListener('click', ()=>{
+      mobilePanel.classList.remove('open');
+      menuToggle.textContent = '☰';
+    });
+  });
+
+  // ── reveal on scroll ──
+  const revealEls = document.querySelectorAll('.reveal');
+  const sections = document.querySelectorAll('section[id]');
+
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if(prefersReduced){
+    revealEls.forEach(el=>el.classList.add('in-view'));
+    sections.forEach(s=>s.classList.add('in-view'));
+  } else {
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:.15});
+    revealEls.forEach(el=>io.observe(el));
+
+    const sectionIO = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting) entry.target.classList.add('in-view');
+      });
+    }, {threshold:.25});
+    sections.forEach(s=>sectionIO.observe(s));
+  }
+
+  // ── fallback de imágenes que no existen todavía ──
+  document.querySelectorAll('figure[data-slot] img').forEach(img=>{
+    img.addEventListener('error', ()=>{
+      img.closest('figure').classList.add('placeholder');
+      img.remove();
+    });
+  });
+</script>
+
+</body>
+</html>
